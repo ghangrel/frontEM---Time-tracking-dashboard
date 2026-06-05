@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time tracking dashboard</title>
+</head>
+<body>
+    <main class="dashboard-grid">
+        <article class="main-card">
+            <section class="profile">
+                <img class="img-profile" src="./img/image-jeremy.png" alt="">
+                <div class="text">
+                    <span>Report for</span>
+                    <h1>Jeremy Robson</h1>
+                </div>
+            </section>
+            <section class="nav">
+                <p class="period">Daily</p>
+                <p class="period selected">Weekly</p>
+                <p class="period">Monthly</p>
+            </section>
+        </article>
+        <article class="data-card" id="card-template">
+        <section class="data-display">
+            <div class="line-a">
+                <p class="title">Work</p>
+                <img class="dots" src="./img/icon-ellipsis.svg" alt="options">
+            </div>
+            <div class="line-b">
+                <h2 class="current">32hrs</h2>
+                <span class="previous">Last Week - 36hrs</span>
+            </div>
+        </section>
+    </article>
+    </main>
+
+</body>
+</html>
